@@ -37,7 +37,7 @@ class _DevLensPanelState extends State<DevLensPanel>
           return Transform.scale(
             scale: scale,
             child: Opacity(
-              opacity: (scale - 0.9) * 10,
+              opacity: ((scale - 0.9) * 10).clamp(0.0, 1.0),
               child: child,
             ),
           );
