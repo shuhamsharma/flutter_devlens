@@ -1,9 +1,9 @@
-## 0.0.1
+## 0.1.0
 
-- Initial release of `flutter_devlens`.
-- Floating draggable overlay button.
-- Expandable developer panel with Glassmorphism UI.
-- Custom logging system (`DevLens.log`).
-- Navigation route tracking.
-- Device info section.
-- Debug-only activation.
+- Initial stable release.
+- Premium Glassmorphism UI.
+- Network Inspector for Dio.
+- Contextual Logger (Info, Warn, Error).
+- Navigation Route Tracking.
+- Device Metrics Inspector.
+- Draggable Floating Overlay.
