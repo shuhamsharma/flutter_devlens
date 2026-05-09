@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'empty_state.dart';
@@ -16,7 +17,8 @@ class TabNetwork extends StatelessWidget {
           return const DevLensEmptyState(
             icon: Icons.hub_rounded,
             title: 'No Network Traffic',
-            message: 'Add DevLensDioInterceptor to your Dio instance to track requests.',
+            message:
+                'Add DevLensDioInterceptor to your Dio instance to track requests.',
           );
         }
 
@@ -47,15 +49,17 @@ class _NetworkRequestCardState extends State<_NetworkRequestCard> {
 
   @override
   Widget build(BuildContext context) {
-    final statusColor = _getStatusColor(widget.log.status, widget.log.statusCode);
-    
+    final statusColor =
+        _getStatusColor(widget.log.status, widget.log.statusCode);
+
     return Container(
-      margin: const EdgeInsets.bottom(8),
+      margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(
         color: Colors.white.withOpacity(0.03),
         borderRadius: BorderRadius.circular(12),
         border: Border.all(
-          color: _isExpanded ? Colors.blueAccent.withOpacity(0.3) : Colors.white10,
+          color:
+              _isExpanded ? Colors.blueAccent.withOpacity(0.3) : Colors.white10,
         ),
       ),
       child: Column(
@@ -126,7 +130,9 @@ class _NetworkRequestCardState extends State<_NetworkRequestCard> {
                     ),
                   ),
                   Icon(
-                    _isExpanded ? Icons.keyboard_arrow_up_rounded : Icons.keyboard_arrow_down_rounded,
+                    _isExpanded
+                        ? Icons.keyboard_arrow_up_rounded
+                        : Icons.keyboard_arrow_down_rounded,
                     color: Colors.white24,
                     size: 20,
                   ),

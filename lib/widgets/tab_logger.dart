@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'empty_state.dart';
@@ -23,7 +24,8 @@ class TabLogger extends StatelessWidget {
         return ListView.separated(
           padding: const EdgeInsets.all(16),
           itemCount: logs.length,
-          separatorBuilder: (_, __) => const Divider(color: Colors.white10, height: 1),
+          separatorBuilder: (_, __) =>
+              const Divider(color: Colors.white10, height: 1),
           itemBuilder: (context, index) {
             final log = logs[logs.length - 1 - index];
             return Padding(

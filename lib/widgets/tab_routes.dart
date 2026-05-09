@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'empty_state.dart';
@@ -16,7 +17,8 @@ class TabRoutes extends StatelessWidget {
           return const DevLensEmptyState(
             icon: Icons.alt_route_rounded,
             title: 'No Routes Tracked',
-            message: 'Add DevLens.routeObserver to your MaterialApp to track navigation.',
+            message:
+                'Add DevLens.routeObserver to your MaterialApp to track navigation.',
           );
         }
 
@@ -38,12 +40,14 @@ class TabRoutes extends StatelessWidget {
                         decoration: BoxDecoration(
                           color: isLatest ? Colors.blueAccent : Colors.white12,
                           shape: BoxShape.circle,
-                          boxShadow: isLatest ? [
-                            BoxShadow(
-                              color: Colors.blueAccent.withOpacity(0.4),
-                              blurRadius: 8,
-                            )
-                          ] : null,
+                          boxShadow: isLatest
+                              ? [
+                                  BoxShadow(
+                                    color: Colors.blueAccent.withOpacity(0.4),
+                                    blurRadius: 8,
+                                  )
+                                ]
+                              : null,
                         ),
                       ),
                       if (index != routes.length - 1)
@@ -68,7 +72,9 @@ class TabRoutes extends StatelessWidget {
                             style: TextStyle(
                               color: isLatest ? Colors.white : Colors.white54,
                               fontSize: 14,
-                              fontWeight: isLatest ? FontWeight.bold : FontWeight.normal,
+                              fontWeight: isLatest
+                                  ? FontWeight.bold
+                                  : FontWeight.normal,
                               letterSpacing: -0.2,
                             ),
                           ),

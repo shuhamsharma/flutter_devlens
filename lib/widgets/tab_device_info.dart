@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'dart:io';
 import 'package:flutter/material.dart';
 
@@ -7,14 +8,20 @@ class TabDeviceInfo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final mediaQuery = MediaQuery.of(context);
-    
+
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
         _buildInfoGroup('Display', [
-          _InfoRow(label: 'Width', value: '${mediaQuery.size.width.toStringAsFixed(1)} px'),
-          _InfoRow(label: 'Height', value: '${mediaQuery.size.height.toStringAsFixed(1)} px'),
-          _InfoRow(label: 'Pixel Ratio', value: mediaQuery.devicePixelRatio.toString()),
+          _InfoRow(
+              label: 'Width',
+              value: '${mediaQuery.size.width.toStringAsFixed(1)} px'),
+          _InfoRow(
+              label: 'Height',
+              value: '${mediaQuery.size.height.toStringAsFixed(1)} px'),
+          _InfoRow(
+              label: 'Pixel Ratio',
+              value: mediaQuery.devicePixelRatio.toString()),
           _InfoRow(label: 'Orientation', value: mediaQuery.orientation.name),
         ]),
         const SizedBox(height: 24),

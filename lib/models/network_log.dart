@@ -6,9 +6,9 @@ class NetworkLog {
   final String method;
   final Map<String, dynamic> requestHeaders;
   final dynamic requestBody;
-  final Map<String, dynamic>? responseHeaders;
-  final dynamic responseBody;
-  final int? statusCode;
+  Map<String, dynamic>? responseHeaders;
+  dynamic responseBody;
+  int? statusCode;
   final DateTime startTime;
   DateTime? endTime;
   NetworkStatus status;

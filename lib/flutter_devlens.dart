@@ -6,8 +6,6 @@ import 'core/devlens_controller.dart';
 import 'models/dev_log.dart';
 import 'overlay/devlens_overlay.dart';
 import 'routes/devlens_route_observer.dart';
-import 'inspector/devlens_dio_interceptor.dart';
-import 'models/network_log.dart';
 
 export 'models/dev_log.dart';
 export 'models/network_log.dart';

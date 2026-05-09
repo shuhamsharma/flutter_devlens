@@ -8,8 +8,10 @@ class DevLensController {
   static final DevLensController instance = DevLensController._();
 
   final ValueNotifier<List<DevLog>> logs = ValueNotifier<List<DevLog>>([]);
-  final ValueNotifier<List<RouteLog>> routes = ValueNotifier<List<RouteLog>>([]);
-  final ValueNotifier<List<NetworkLog>> networkLogs = ValueNotifier<List<NetworkLog>>([]);
+  final ValueNotifier<List<RouteLog>> routes =
+      ValueNotifier<List<RouteLog>>([]);
+  final ValueNotifier<List<NetworkLog>> networkLogs =
+      ValueNotifier<List<NetworkLog>>([]);
   final ValueNotifier<bool> isPanelVisible = ValueNotifier<bool>(false);
 
   void log(String message, {LogType type = LogType.info}) {
@@ -39,7 +41,8 @@ class DevLensController {
     }
   }
 
-  void updateNetworkLog(String id, {
+  void updateNetworkLog(
+    String id, {
     int? statusCode,
     dynamic responseBody,
     Map<String, dynamic>? responseHeaders,

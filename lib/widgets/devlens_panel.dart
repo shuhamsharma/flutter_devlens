@@ -1,3 +1,4 @@
+// ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'glass_card.dart';
 import 'tab_logger.dart';
@@ -13,7 +14,8 @@ class DevLensPanel extends StatefulWidget {
   State<DevLensPanel> createState() => _DevLensPanelState();
 }
 
-class _DevLensPanelState extends State<DevLensPanel> with SingleTickerProviderStateMixin {
+class _DevLensPanelState extends State<DevLensPanel>
+    with SingleTickerProviderStateMixin {
   late TabController _tabController;
 
   @override
@@ -25,7 +27,7 @@ class _DevLensPanelState extends State<DevLensPanel> with SingleTickerProviderSt
   @override
   Widget build(BuildContext context) {
     final size = MediaQuery.of(context).size;
-    
+
     return Center(
       child: TweenAnimationBuilder<double>(
         tween: Tween(begin: 0.9, end: 1.0),

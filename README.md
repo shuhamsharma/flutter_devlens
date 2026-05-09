@@ -1,5 +1,7 @@
 # flutter_devlens 🔍
 
+![Hero Banner](screenshots/hero_banner.png)
+
 [![Pub Version](https://img.shields.io/pub/v/flutter_devlens)](https://pub.dev/packages/flutter_devlens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Flutter](https://img.shields.io/badge/Flutter-Stable-blue.svg)](https://flutter.dev)
@@ -18,6 +20,12 @@ Most developer tools are cluttered or look like basic widget packages. **DevLens
 - **📱 Device Metrics**: Instant access to display dimensions, pixel ratios, and platform-specific metadata.
 - **🎨 Elite UI**: Modern dark-mode glassmorphism design with smooth 60fps animations.
 - **🕹️ Draggable Overlay**: A minimalist floating bubble that stays accessible but out of the way.
+
+## 📸 Screenshots
+
+| Logs Panel | Network Inspector |
+| :---: | :---: |
+| ![Logs](screenshots/logs.png) | ![Network](screenshots/network.png) |
 
 ## 📦 Installation
 
@@ -61,16 +69,6 @@ final dio = Dio();
 dio.interceptors.add(DevLensDioInterceptor());
 ```
 
-## 📖 Usage Examples
-
-### Custom Logging
-
-```dart
-DevLens.log("User session started");
-DevLens.warn("Low disk space detected");
-DevLens.error("API Auth Failed: 401");
-```
-
 ## 🗺️ Roadmap
 
 - [ ] **State Inspector**: Support for Provider, Riverpod, and Bloc.
@@ -80,8 +78,14 @@ DevLens.error("API Auth Failed: 401");
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request. For major changes, please open an issue first to discuss what you would like to change.
+Contributions are welcome! Check out our [Contributing Guide](CONTRIBUTING.md).
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+<p align="center">
+  <img src="screenshots/social_preview.png" width="400">
+</p>

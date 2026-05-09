@@ -22,7 +22,6 @@ class DevLensShowcaseApp extends StatelessWidget {
           brightness: Brightness.light,
         ),
         useMaterial3: true,
-        fontFamily: 'Inter',
       ),
       navigatorObservers: [DevLens.routeObserver],
       home: const DashboardScreen(),
@@ -46,26 +45,18 @@ class _DashboardScreenState extends State<DashboardScreen> {
     _dio.interceptors.add(DevLensDioInterceptor());
     _dio.options.baseUrl = 'https://jsonplaceholder.typicode.com';
     
-    // Seed some initial logs for the demo
     DevLens.log('Application initialized successfully');
     DevLens.log('Analytics session started: v1.0.4');
   }
 
   Future<void> _runDemoSuite() async {
     DevLens.log('Running automated demo suite...');
-    
-    // Successful call
     await _dio.get('/posts/1');
     DevLens.log('Fetched post data: ID 1');
-    
-    // Warning
     DevLens.warn('Slow network detected (Simulated)');
-    
-    // Failed call
     try {
       await _dio.get('/invalid/status/500');
     } catch (_) {}
-    
     DevLens.error('Failed to sync background tasks');
   }
 
@@ -144,7 +135,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
         decoration: BoxDecoration(
           color: Colors.white,
           borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: Colors.black.withOpacity(0.05)),
+          border: Border.all(color: Colors.black.withValues(alpha: 0.05)),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -161,7 +152,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
 
   Widget _buildActionCard(String title, String subtitle, IconData icon, Color color, {VoidCallback? onTap}) {
     return Container(
-      margin: const EdgeInsets.bottom(12),
+      margin: const EdgeInsets.only(bottom: 12),
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(16),
@@ -170,13 +161,13 @@ class _DashboardScreenState extends State<DashboardScreen> {
           decoration: BoxDecoration(
             color: Colors.white,
             borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: Colors.black.withOpacity(0.05)),
+            border: Border.all(color: Colors.black.withValues(alpha: 0.05)),
           ),
           child: Row(
             children: [
               Container(
                 padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(color: color.withOpacity(0.1), borderRadius: BorderRadius.circular(12)),
+                decoration: BoxDecoration(color: color.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(12)),
                 child: Icon(icon, color: color, size: 24),
               ),
               const SizedBox(width: 16),
