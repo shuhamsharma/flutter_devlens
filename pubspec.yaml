@@ -1,6 +1,6 @@
 name: flutter_devlens
 description: A premium, production-quality developer debugging toolkit for Flutter. Features glassmorphism UI, network inspector (Dio), route tracker, and custom logger.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/yourusername/flutter_devlens
 topics:
   - developer-tools

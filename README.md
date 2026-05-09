@@ -1,6 +1,6 @@
 # flutter_devlens 🔍
 
-![Hero Banner](screenshots/hero_banner.png)
+![Hero Banner](https://raw.githubusercontent.com/shuhamsharma/flutter_devlens/main/screenshots/hero_banner.png)
 
 [![Pub Version](https://img.shields.io/pub/v/flutter_devlens)](https://pub.dev/packages/flutter_devlens)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -25,7 +25,7 @@ Most developer tools are cluttered or look like basic widget packages. **DevLens
 
 | Logs Panel | Network Inspector |
 | :---: | :---: |
-| ![Logs](screenshots/logs.png) | ![Network](screenshots/network.png) |
+| ![Logs](https://raw.githubusercontent.com/shuhamsharma/flutter_devlens/main/screenshots/logs.png) | ![Network](https://raw.githubusercontent.com/shuhamsharma/flutter_devlens/main/screenshots/network.png) |
 
 ## 📦 Installation
 
@@ -33,7 +33,7 @@ Add `flutter_devlens` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_devlens: ^0.0.1
+  flutter_devlens: ^0.1.1
 ```
 
 ## 🛠️ Setup
@@ -87,5 +87,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 <p align="center">
-  <img src="screenshots/social_preview.png" width="400">
+  <img src="https://raw.githubusercontent.com/shuhamsharma/flutter_devlens/main/screenshots/social_preview.png" width="400">
 </p>
