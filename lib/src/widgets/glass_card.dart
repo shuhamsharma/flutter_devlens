@@ -2,12 +2,21 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
 
+/// A reusable widget that provides a frosted-glass (glassmorphism) effect.
 class GlassCard extends StatelessWidget {
+  /// The widget to display inside the card.
   final Widget child;
+
+  /// Optional fixed width for the card.
   final double? width;
+
+  /// Optional fixed height for the card.
   final double? height;
+
+  /// Inner spacing for the card content.
   final EdgeInsetsGeometry padding;
 
+  /// Creates a [GlassCard] widget.
   const GlassCard({
     super.key,
     required this.child,

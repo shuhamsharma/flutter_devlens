@@ -5,7 +5,9 @@ import 'empty_state.dart';
 import '../core/devlens_controller.dart';
 import '../models/route_log.dart';
 
+/// A view that displays a timeline of navigation events.
 class TabRoutes extends StatelessWidget {
+  /// Creates a [TabRoutes] widget.
   const TabRoutes({super.key});
 
   @override

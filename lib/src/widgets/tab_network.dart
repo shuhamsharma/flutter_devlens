@@ -5,7 +5,9 @@ import 'empty_state.dart';
 import '../core/devlens_controller.dart';
 import '../models/network_log.dart';
 
+/// A view that displays a detailed history of network requests.
 class TabNetwork extends StatelessWidget {
+  /// Creates a [TabNetwork] widget.
   const TabNetwork({super.key});
 
   @override

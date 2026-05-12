@@ -33,25 +33,33 @@ Add `flutter_devlens` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_devlens: ^0.1.1
+  flutter_devlens: ^0.1.2
+```
+
+Or run:
+
+```bash
+flutter pub add flutter_devlens
 ```
 
 ## 🛠️ Setup
 
 ### 1. Initialize
 
-Call `initialize()` in your `main()` function. By default, it only activates in **Debug mode**.
+Call `DevLens.initialize()` in your `main()` function. This attaches the overlay to your app. By default, it only activates in **Debug mode**.
 
 ```dart
+import 'package:flutter_devlens/flutter_devlens.dart';
+
 void main() {
   DevLens.initialize();
   runApp(const MyApp());
 }
 ```
 
-### 2. Track Navigation
+### 2. Track Navigation (Optional)
 
-Add the `DevLens.routeObserver` to your `MaterialApp`:
+Add `DevLens.routeObserver` to your `MaterialApp` to enable the Navigation Timeline:
 
 ```dart
 MaterialApp(
@@ -60,9 +68,9 @@ MaterialApp(
 )
 ```
 
-### 3. Track Network (Dio)
+### 3. Track Network (Dio) (Optional)
 
-Add the `DevLensDioInterceptor` to your Dio instance:
+Add `DevLensDioInterceptor` to your `Dio` instance to enable the Network Inspector:
 
 ```dart
 final dio = Dio();

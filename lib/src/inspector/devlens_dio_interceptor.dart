@@ -2,6 +2,13 @@ import 'package:dio/dio.dart';
 import '../core/devlens_controller.dart';
 import '../models/network_log.dart';
 
+/// A [Dio] interceptor that automatically records network traffic for DevLens.
+///
+/// Add this to your [Dio] instance to enable network inspection:
+/// ```dart
+/// final dio = Dio();
+/// dio.interceptors.add(DevLensDioInterceptor());
+/// ```
 class DevLensDioInterceptor extends Interceptor {
   final Map<int, String> _requestIds = {};
 

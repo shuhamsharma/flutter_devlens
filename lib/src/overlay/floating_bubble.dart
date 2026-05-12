@@ -1,8 +1,13 @@
 // ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
+import '../widgets/devlens_panel.dart';
 import '../core/devlens_controller.dart';
 
+/// The floating, draggable bubble that serves as the entry point for DevLens.
+///
+/// Tapping this bubble toggles the visibility of the [DevLensPanel].
 class FloatingBubble extends StatefulWidget {
+  /// Creates a [FloatingBubble] widget.
   const FloatingBubble({super.key});
 
   @override

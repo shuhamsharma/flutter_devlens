@@ -2,7 +2,9 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 
+/// A view that displays device hardware and display metrics.
 class TabDeviceInfo extends StatelessWidget {
+  /// Creates a [TabDeviceInfo] widget.
   const TabDeviceInfo({super.key});
 
   @override

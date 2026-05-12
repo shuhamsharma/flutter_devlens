@@ -7,7 +7,11 @@ import 'tab_device_info.dart';
 import 'tab_network.dart';
 import '../core/devlens_controller.dart';
 
+/// The main container for all DevLens debugging tools.
+///
+/// Features a tabbed interface for Logs, Network, Routes, and Device Info.
 class DevLensPanel extends StatefulWidget {
+  /// Creates a [DevLensPanel] widget.
   const DevLensPanel({super.key});
 
   @override

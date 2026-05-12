@@ -5,7 +5,9 @@ import 'empty_state.dart';
 import '../core/devlens_controller.dart';
 import '../models/dev_log.dart';
 
+/// A view that displays a formatted list of application logs.
 class TabLogger extends StatelessWidget {
+  /// Creates a [TabLogger] widget.
   const TabLogger({super.key});
 
   @override

@@ -1,11 +1,18 @@
 // ignore_for_file: deprecated_member_use
 import 'package:flutter/material.dart';
 
+/// A placeholder widget displayed when a tab has no data to show.
 class DevLensEmptyState extends StatelessWidget {
+  /// The icon to display.
   final IconData icon;
+
+  /// The title of the empty state.
   final String title;
+
+  /// The description of the empty state.
   final String message;
 
+  /// Creates a [DevLensEmptyState] widget.
   const DevLensEmptyState({
     super.key,
     required this.icon,

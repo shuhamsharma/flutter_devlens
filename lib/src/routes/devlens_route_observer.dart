@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
 import '../core/devlens_controller.dart';
 
+/// A [RouteObserver] that tracks navigation events for DevLens.
+///
+/// Automatically records route pushes and replacements to provide a
+/// navigation history timeline in the DevLens panel.
 class DevLensRouteObserver extends RouteObserver<PageRoute<dynamic>> {
   @override
   void didPush(Route<dynamic> route, Route<dynamic>? previousRoute) {

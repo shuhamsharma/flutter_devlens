@@ -1,22 +1,31 @@
-library flutter_devlens;
+
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'core/devlens_controller.dart';
-import 'models/dev_log.dart';
-import 'overlay/devlens_overlay.dart';
-import 'routes/devlens_route_observer.dart';
+import 'src/core/devlens_controller.dart';
+import 'src/models/dev_log.dart';
+import 'src/overlay/devlens_overlay.dart';
+import 'src/routes/devlens_route_observer.dart';
 
-export 'models/dev_log.dart';
-export 'models/network_log.dart';
-export 'inspector/devlens_dio_interceptor.dart';
+export 'src/models/dev_log.dart';
+export 'src/models/network_log.dart';
+export 'src/inspector/devlens_dio_interceptor.dart';
+export 'src/routes/devlens_route_observer.dart';
 
+/// The main entry point for the DevLens debugging toolkit.
+///
+/// Provides methods to initialize the overlay and log custom messages.
 class DevLens {
+  /// Navigation observer to track route changes in the [MaterialApp].
+  ///
+  /// Add this to your [MaterialApp.navigatorObservers] or GoRouter observers.
   static final DevLensRouteObserver routeObserver = DevLensRouteObserver();
 
-  /// Initializes DevLens and attaches the overlay to the application.
-  /// Should be called before [runApp] or in the first screen.
-  /// Only active in debug mode by default.
+  /// Initializes the DevLens overlay system.
+  ///
+  /// By default, it only activates in debug mode. Use [forceEnable] to
+  /// enable it in profile or release builds (not recommended for production).
+  /// Should be called before [runApp] or in the root widget's initState.
   static void initialize({bool forceEnable = false}) {
     if (!kDebugMode && !forceEnable) return;
 
@@ -35,17 +44,19 @@ class DevLens {
     }
   }
 
-  /// Add a log entry to the DevLens panel.
+  /// Appends a custom log entry to the DevLens logs panel.
+  ///
+  /// Useful for tracking application state transitions or events.
   static void log(String message, {LogType type = LogType.info}) {
     DevLensController.instance.log(message, type: type);
   }
 
-  /// Warning log shorthand.
+  /// Convenience method for logging warning messages.
   static void warn(String message) {
     log(message, type: LogType.warning);
   }
 
-  /// Error log shorthand.
+  /// Convenience method for logging error messages.
   static void error(String message) {
     log(message, type: LogType.error);
   }

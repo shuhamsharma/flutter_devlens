@@ -3,9 +3,14 @@ import 'floating_bubble.dart';
 import '../widgets/devlens_panel.dart';
 import '../core/devlens_controller.dart';
 
+/// Manager for the DevLens overlay entry.
+///
+/// Handles the creation and insertion of the [OverlayEntry] into 
+/// the application's [Overlay] stack.
 class DevLensOverlay {
   static OverlayEntry? _entry;
 
+  /// Displays the DevLens overlay on the screen.
   static void show() {
     if (_entry != null) return;
 
