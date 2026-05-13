@@ -1,9 +1,13 @@
-## 0.1.2
+## 0.1.3
 
 - **Documentation**: Added professional Dart documentation comments to all public APIs.
 - **Modernization**: Updated SDK constraints to `>=3.3.0` and modernized all core dependencies.
 - **Quality**: Enhanced package metadata and improved pub.dev score.
-- **Maintenance**: Minor stability improvements and UI refinements in the Glassmorphism overlay.
+- **Maintenance**: Refactored internal structure to `lib/src` for better package hygiene.
+
+## 0.1.2
+
+- Minor stability improvements and UI refinements in the Glassmorphism overlay.
 
 ## 0.1.1
 

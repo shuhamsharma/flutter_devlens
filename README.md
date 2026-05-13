@@ -33,7 +33,7 @@ Add `flutter_devlens` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  flutter_devlens: ^0.1.2
+  flutter_devlens: ^0.1.3
 ```
 
 Or run:
