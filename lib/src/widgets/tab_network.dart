@@ -2,6 +2,7 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'empty_state.dart';
+import 'copyable_text.dart';
 import '../core/devlens_controller.dart';
 import '../models/network_log.dart';
 
@@ -262,22 +263,13 @@ class _DetailSection extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 4),
-          Container(
-            width: double.infinity,
-            padding: const EdgeInsets.all(8),
-            decoration: BoxDecoration(
-              color: Colors.black26,
-              borderRadius: BorderRadius.circular(8),
-            ),
-            child: Text(
+          if (isCode)
+            CopyableCodeBlock(content: content)
+          else
+            CopyableText(
               content,
-              style: TextStyle(
-                color: Colors.white70,
-                fontSize: 11,
-                fontFamily: isCode ? 'monospace' : null,
-              ),
+              style: const TextStyle(color: Colors.white70, fontSize: 11),
             ),
-          ),
         ],
       ),
     );

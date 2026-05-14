@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'empty_state.dart';
+import 'copyable_text.dart';
 import '../core/devlens_controller.dart';
 import '../models/dev_log.dart';
 
@@ -50,13 +51,14 @@ class TabLogger extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: 6),
-                  Text(
+                  CopyableText(
                     log.message,
                     style: const TextStyle(
                       color: Colors.white70,
                       fontSize: 13,
                       height: 1.4,
                     ),
+                    showCopyButton: true,
                   ),
                 ],
               ),

@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'empty_state.dart';
+import 'copyable_text.dart';
 import '../core/devlens_controller.dart';
 import '../models/route_log.dart';
 
@@ -69,7 +70,7 @@ class TabRoutes extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
+                          CopyableText(
                             route.name,
                             style: TextStyle(
                               color: isLatest ? Colors.white : Colors.white54,
@@ -79,6 +80,7 @@ class TabRoutes extends StatelessWidget {
                                   : FontWeight.normal,
                               letterSpacing: -0.2,
                             ),
+                            showCopyButton: true,
                           ),
                           const SizedBox(height: 4),
                           Text(
