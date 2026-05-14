@@ -1,6 +1,7 @@
 // ignore_for_file: deprecated_member_use
 import 'dart:io';
 import 'package:flutter/material.dart';
+import 'copyable_text.dart';
 
 /// A view that displays device hardware and display metrics.
 class TabDeviceInfo extends StatelessWidget {
@@ -82,12 +83,18 @@ class _InfoRow extends StatelessWidget {
             label,
             style: const TextStyle(color: Colors.white38, fontSize: 13),
           ),
-          Text(
-            value,
-            style: const TextStyle(
-              color: Colors.white70,
-              fontSize: 13,
-              fontFamily: 'monospace',
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.only(left: 16),
+              child: CopyableText(
+                value,
+                style: const TextStyle(
+                  color: Colors.white70,
+                  fontSize: 13,
+                  fontFamily: 'monospace',
+                ),
+                showCopyButton: true,
+              ),
             ),
           ),
         ],
